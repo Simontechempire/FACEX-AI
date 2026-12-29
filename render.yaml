@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: facex-ai
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: APP_URL
+        value: https://facexai.com
+      - key: ALLOWED_ORIGINS
+        value: https://facexai.com,https://www.facexai.com
+      - key: DEFAULT_PROVIDER
+        value: groq
