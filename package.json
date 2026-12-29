@@ -5,6 +5,10 @@
   "description": "FACEX AI — Intelligence Without Limits.",
   "type": "module",
   "engines": { "node": ">=20" },
-  "scripts": { "start": "node server.js", "dev": "node --watch server.js", "check": "node --check server.js && node --check 02-frontend/dashboard/App.js && node --check 02-frontend/dashboard/Script.js" },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check": "node --check server.js && node --check 02-frontend/dashboard/App.js && node --check 02-frontend/dashboard/Script.js && node --check 04-ai-engine/model-router/router.js && node --check 06-ai-providers/index.js"
+  },
   "dependencies": {}
 }
