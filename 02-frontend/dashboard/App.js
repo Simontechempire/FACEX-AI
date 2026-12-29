@@ -1,0 +1,1 @@
+export const FACEX_DASHBOARD = Object.freeze({name:"FACEX AI",brand:"FACELESS TECH",domain:"https://facexai.com",tagline:"Intelligence Without Limits.",theme:{background:"#0B0912",accent:"#7C3AED",highlight:"#A78BFA"}});
