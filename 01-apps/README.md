@@ -1,0 +1,2 @@
+# Apps
+Application entry points for the web experience, chat, admin, developer portal, mobile, desktop, docs, model hub, API console and studio. The production web/chat entry is served by the dashboard in 02-frontend.
