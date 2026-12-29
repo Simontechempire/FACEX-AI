@@ -1,0 +1,1 @@
+export const domain={app:"https://facexai.com",www:"https://www.facexai.com",api:"https://api.facexai.com",models:"https://models.facexai.com",docs:"https://docs.facexai.com"};
