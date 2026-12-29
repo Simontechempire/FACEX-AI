@@ -1,30 +1,45 @@
 # FACEX AI
 
 **Intelligence Without Limits.**  
-A FACELESS TECH product workspace configured for **https://facexai.com**.
+A FACELESS TECH AI workspace.
+
+## Live application
+https://facex-ai.onrender.com
 
 ## Run locally
 1. Install Node.js 20 or newer.
 2. Copy `.env.example` to `.env`.
 3. Add at least one provider API key.
-4. Run `npm start` and open http://localhost:3000.
+4. Run `npm install`, then `npm start`.
+5. Open http://localhost:3000.
 
 ## Deploy on Render
-The repository includes a Render Blueprint. It configures the application defaults and prompts for the provider secrets. Add your actual API keys in the Render Environment tab; secret values are never committed to GitHub. Configure the custom domain and DNS separately.
+The repository includes a Render Blueprint. Render supplies the listening port automatically. Add your provider API keys in the Render Environment tab; never commit secret values to GitHub. The immediate app URL is the Render service URL above. A custom domain can be connected later after DNS is configured.
 
-## Workspace
-- Overview dashboard with live API health and provider/model counts.
-- Responsive navigation and AI chat interface.
-- Model Hub showing the available FACEX routing profiles.
-- Developer API page with endpoint and integration example.
-- Settings page showing which provider keys are configured.
-- Server-side integrations for Groq, Gemini and OpenRouter (additional adapters remain available in code).
+## Workspace features
+- Large responsive ChatGPT-style chat workspace.
+- Copy response, positive/negative feedback, read aloud, and share actions.
+- URL links in messages open in a new browser tab.
+- Upload up to 8 files, 25 MB each, for server-side inspection.
+- ZIP archive entry inspection with detection of known WhatsApp backup/export paths.
+- Text, JSON, CSV, XML, Markdown and log-file text extraction.
+- Overview, Model Hub, Developer API and provider settings pages.
+- Server-side provider integrations for Groq, Gemini and OpenRouter.
 
-## Default model
-Groq uses `openai/gpt-oss-120b`. Other providers use their adapter's own default model unless explicitly configured for that provider.
+## File-analysis limits
+ZIP entry names are inspected without extracting files to disk. The scan can identify known WhatsApp-related database, backup, media and export paths if those paths exist in the archive. It cannot prove that WhatsApp is installed on a device or decrypt protected backups.
+
+Text-based supported files are partially extracted. PDF text extraction is not currently enabled. Image, video and audio uploads currently receive MIME type and size inspection only; visual understanding, video frame analysis and speech transcription are not yet enabled. The UI must not describe those metadata checks as full media understanding.
+
+## AI providers
+- Groq default: `openai/gpt-oss-120b`
+- Gemini default: `gemini-3.5-flash-lite` through Google's Interactions API.
+- OpenRouter uses its configured adapter default.
+
+Gemini model availability and quotas depend on the Google AI Studio project and API key. Switching to the current model does not guarantee that a given key has access or quota.
 
 ## Model naming
-FACEX-1, FACEX Reason, FACEX Code and FACEX Mini are routing profiles at this stage. They are not claims that proprietary FACEX foundation models have already been trained or deployed.
+FACEX 1, FACEX Reason, FACEX Code and FACEX Mini are routing profiles powered by connected providers. They are not claims that proprietary FACEX foundation models have already been trained or deployed.
 
 ## Environment
-See `.env.example`. Never commit real API keys.
+See `.env.example`. Required secret variables are provider keys. Never commit real API keys.
