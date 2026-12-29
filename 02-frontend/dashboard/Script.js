@@ -13,5 +13,5 @@ prompt.addEventListener("input",()=>{prompt.style.height="auto";prompt.style.hei
 $("newChat").addEventListener("click",()=>{history=[];messages.replaceChildren();welcome.classList.remove("hidden");prompt.focus();});
 document.querySelectorAll("[data-prompt]").forEach(button=>button.addEventListener("click",()=>{prompt.value=button.dataset.prompt;sendMessage();}));
 $("menuButton").addEventListener("click",()=>$("sidebar").classList.toggle("open"));
-$("settingsButton").addEventListener("click",()=>toast("Provider keys are managed securely in your hosting environment."));
+$("settingsButton").addEventListener("click",()=>{window.location.href="/HTML.settings";});
 $("modelsLink").addEventListener("click",async()=>{try{const r=await fetch("/api/models");const d=await r.json();toast("Available model routes: "+d.models.map(m=>m.name).join(", "));}catch{toast("Model service is unavailable.");}});
