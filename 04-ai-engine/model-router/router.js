@@ -14,7 +14,8 @@ export function listModels(){return catalog;}
 export function getProviderStatus(){return Object.entries(providers).map(([id,p])=>({id,configured:Boolean(p.configured())}));}
 export async function chatCompletion({messages,provider,model,system,media=[]}){
  let chosen=provider||process.env.DEFAULT_PROVIDER||"groq";
- if(media.length&&providers.gemini?.configured())chosen="gemini";
+ const needsGemini=media.length>0||messages.some(m=>/https?:\/\//i.test(m.content||""));
+ if(needsGemini){if(!providers.gemini?.configured()){const e=new Error("Gemini is required for image/audio/video analysis and URL retrieval. Add GEMINI_API_KEY in Render Environment.");e.status=503;throw e;}chosen="gemini";}
  const adapter=providers[chosen];
  if(!adapter){const e=new Error("That AI provider is not supported.");e.status=400;throw e;}
  if(!adapter.configured()){const e=new Error(`${chosen} is not configured. Add its API key in your hosting environment.`);e.status=503;throw e;}
