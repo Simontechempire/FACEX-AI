@@ -1,6 +1,6 @@
 {
   "name": "facex-ai",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "description": "FACEX AI — Intelligence Without Limits.",
   "type": "module",
@@ -8,7 +8,10 @@
   "scripts": {
     "start": "node server.js",
     "dev": "node --watch server.js",
-    "check": "node --check server.js && node --check 02-frontend/dashboard/App.js && node --check 02-frontend/dashboard/Script.js && node --check 04-ai-engine/model-router/router.js && node --check 06-ai-providers/index.js"
+    "check": "node --check server.js && node --check 02-frontend/dashboard/Script.js && node --check 04-ai-engine/model-router/router.js && node --check 06-ai-providers/index.js && node --check 06-ai-providers/gemini/adapter.js"
   },
-  "dependencies": {}
+  "dependencies": {
+    "busboy": "^1.6.0",
+    "yauzl": "^3.2.0"
+  }
 }
