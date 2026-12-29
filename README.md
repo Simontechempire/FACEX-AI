@@ -20,16 +20,17 @@ The repository includes a Render Blueprint. Render supplies the listening port a
 - Large responsive ChatGPT-style chat workspace.
 - Copy response, positive/negative feedback, read aloud, and share actions.
 - URL links in messages open in a new browser tab.
-- Upload up to 8 files, 25 MB each, for server-side inspection.
-- ZIP archive entry inspection with detection of known WhatsApp backup/export paths.
-- Text, JSON, CSV, XML, Markdown and log-file text extraction.
+- Upload images, audio, video, PDFs, ZIP archives and supported text files directly in chat (up to 6 files, 18 MB each).
+- Images/audio/video/PDF content is passed to Gemini multimodal input; recent attachments remain available for follow-up turns in the current browser session.
+- ZIP archive entry inspection with detection of known WhatsApp backup/export paths; supported text formats are extracted for AI discussion.
+- Gemini URL Context and Google Search tools are enabled for public URL retrieval and web-grounded answers.
 - Overview, Model Hub, Developer API and provider settings pages.
 - Server-side provider integrations for Groq, Gemini and OpenRouter.
 
 ## File-analysis limits
 ZIP entry names are inspected without extracting files to disk. The scan can identify known WhatsApp-related database, backup, media and export paths if those paths exist in the archive. It cannot prove that WhatsApp is installed on a device or decrypt protected backups.
 
-Text-based supported files are partially extracted. PDF text extraction is not currently enabled. Image, video and audio uploads currently receive MIME type and size inspection only; visual understanding, video frame analysis and speech transcription are not yet enabled. The UI must not describe those metadata checks as full media understanding.
+Text-based supported files are partially extracted. PDF text extraction is not currently enabled. Media interpretation depends on Gemini model support, MIME type, request limits and the user's API key quota. Public URLs may still fail when blocked by login, robots restrictions or unavailable pages. The UI must not describe those metadata checks as full media understanding.
 
 ## AI providers
 - Groq default: `openai/gpt-oss-120b`
