@@ -9,18 +9,18 @@ services:
     envVars:
       - key: NODE_ENV
         value: production
-      - key: PORT
-        value: "3000"
       - key: APP_URL
-        value: https://facexai.com
+        value: https://facex-ai.onrender.com
       - key: API_BASE_URL
-        value: https://api.facexai.com
+        value: https://facex-ai.onrender.com
       - key: ALLOWED_ORIGINS
-        value: https://facexai.com,https://www.facexai.com
+        value: https://facex-ai.onrender.com
       - key: DEFAULT_PROVIDER
         value: groq
       - key: DEFAULT_MODEL
         value: openai/gpt-oss-120b
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash-lite
       - key: GROQ_API_KEY
         sync: false
       - key: GEMINI_API_KEY
