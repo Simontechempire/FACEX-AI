@@ -1,30 +1,33 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0b0912"><meta name="description" content="FACEX AI by FACELESS TECH — Intelligence Without Limits. Explore a smarter AI workspace.">
-<link rel="canonical" href="https://facexai.com/"><title>FACEX AI — Intelligence Without Limits</title>
-<link rel="stylesheet" href="/Style.css">
-</head>
-<body>
-<div class="app-shell">
-<aside class="sidebar" id="sidebar">
-<a class="brand" href="/"><span class="brand-mark">F</span><span>FACEX <b>AI</b><small>BY FACELESS TECH</small></span></a>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b0912"><meta name="description" content="FACEX AI by FACELESS TECH — Intelligence Without Limits."><link rel="canonical" href="https://facexai.com/"><title>FACEX AI — Workspace</title><link rel="stylesheet" href="/Style.css"></head>
+<body><div class="app-shell">
+<aside class="sidebar" id="sidebar"><a class="brand" href="/"><span class="brand-mark">F</span><span>FACEX <b>AI</b><small>BY FACELESS TECH</small></span></a>
 <button class="new-chat" id="newChat">＋ <span>New chat</span></button>
-<div class="side-label">WORKSPACE</div><button class="side-link active">✧ <span>AI Chat</span></button><button class="side-link" id="modelsLink">◈ <span>Models</span></button>
-<div class="side-label">RECENT</div><div id="history" class="history"><p class="muted">Your conversations will appear here.</p></div>
-<div class="sidebar-bottom"><div class="profile"><div class="avatar">F</div><div><b>FACEX User</b><small>Free workspace</small></div><button id="settingsButton" title="Settings">⚙</button></div></div>
-</aside>
-<main class="main">
-<header class="topbar"><button class="mobile-menu" id="menuButton">☰</button><div class="crumb">FACEX AI <span>/</span> <b>Chat</b></div><div class="top-actions"><span class="status-dot"></span><span class="status-text">Workspace</span><a href="https://facexai.com" class="top-link">facexai.com ↗</a></div></header>
-<section class="chat-area" id="chatArea">
-<div class="welcome" id="welcome"><div class="orb"><span>F</span></div><div class="eyebrow">YOUR INTELLIGENCE WORKSPACE</div><h1>What can I help you<br><em>create today?</em></h1><p>One platform. Multiple intelligences. Infinite possibilities.</p>
-<div class="suggestions"><button data-prompt="Explain a complex topic in simple terms."><span>✧</span><b>Learn something</b><small>Break down any topic</small></button><button data-prompt="Help me build a project from scratch."><span>⌘</span><b>Build a project</b><small>Plan, code and create</small></button><button data-prompt="Write a clear and engaging article about technology."><span>✎</span><b>Write something</b><small>Ideas into words</small></button><button data-prompt="Give me five creative business ideas."><span>◈</span><b>Explore ideas</b><small>Think beyond limits</small></button></div></div>
-<div class="messages" id="messages" aria-live="polite"></div>
+<div class="side-label">WORKSPACE</div>
+<button class="side-link active" data-page="overview">⌂ <span>Overview</span></button>
+<button class="side-link" data-page="chat">✧ <span>AI Chat</span></button>
+<button class="side-link" data-page="models">◈ <span>Model Hub</span></button>
+<div class="side-label">DEVELOPERS</div><button class="side-link" data-page="api">⌘ <span>API Platform</span></button>
+<div class="side-label">PREFERENCES</div><button class="side-link" data-page="settings">⚙ <span>Settings</span></button>
+<div class="sidebar-bottom"><div class="profile"><div class="avatar">F</div><div><b>FACEX Workspace</b><small>Guest session</small></div></div><div class="side-foot">Intelligence Without Limits.</div></div></aside>
+<main class="main"><header class="topbar"><button class="mobile-menu" id="menuButton" aria-label="Open menu">☰</button><div class="crumb">FACEX AI <span>/</span> <b id="pageCrumb">Overview</b></div><div class="top-actions"><span class="status-dot" id="healthDot"></span><span class="status-text" id="healthText">Checking service</span><a href="https://facexai.com" class="top-link">facexai.com ↗</a></div></header>
+<section class="page active" id="page-overview"><div class="page-heading"><div><div class="eyebrow">YOUR AI WORKSPACE</div><h1>Welcome to <em>FACEX AI.</em></h1><p>One platform. Multiple intelligences. Infinite possibilities.</p></div><button class="primary-button" data-go="chat">＋ Start a conversation</button></div>
+<div class="stats-grid"><article class="stat-card"><span>PLATFORM</span><strong>FACEX AI</strong><small>By FACELESS TECH</small></article><article class="stat-card"><span>AI PROVIDERS</span><strong id="providerCount">—</strong><small id="providerSub">Checking connections</small></article><article class="stat-card"><span>MODEL ROUTES</span><strong id="modelCount">—</strong><small>Available routes</small></article><article class="stat-card"><span>API SERVICE</span><strong id="serviceState">Checking</strong><small id="serviceDomain">facexai.com</small></article></div>
+<div class="section-heading"><div><h2>Workspace</h2><p>Continue with an available FACEX AI service.</p></div></div><div class="workspace-grid">
+<button class="workspace-card featured" data-go="chat"><span class="card-icon">✧</span><b>FACEX Chat</b><p>Chat with AI using your connected provider.</p><span class="card-action">Open chat →</span></button>
+<button class="workspace-card" data-go="models"><span class="card-icon">◈</span><b>Model Hub</b><p>View FACEX model routes and connected providers.</p><span class="card-action">Explore models →</span></button>
+<button class="workspace-card" data-go="api"><span class="card-icon">⌘</span><b>Developer API</b><p>View the current API endpoint and integration details.</p><span class="card-action">View API →</span></button>
+<button class="workspace-card" data-go="settings"><span class="card-icon">⚙</span><b>Workspace settings</b><p>Check provider connection status and configuration.</p><span class="card-action">Open settings →</span></button></div>
+<div class="notice"><b>About FACEX models</b><p>FACEX model names currently represent routing profiles powered by connected AI providers. Independently trained FACEX-owned model weights are not deployed yet.</p></div>
 </section>
-<footer class="composer-wrap"><div class="composer"><textarea id="prompt" rows="1" placeholder="Message FACEX AI..." aria-label="Message FACEX AI"></textarea><div class="composer-tools"><div class="tool-left"><select id="provider" aria-label="AI provider"><option value="groq">Groq</option><option value="gemini">Gemini</option><option value="openai">OpenAI</option><option value="claude">Claude</option><option value="openrouter">OpenRouter</option></select><span class="secure">⌁ Private by design</span></div><button id="sendButton" class="send" aria-label="Send message">↑</button></div></div><p class="disclaimer">FACEX AI can make mistakes. Verify important information.</p></footer>
-</main>
-</div>
-<div class="toast" id="toast" role="status"></div>
-<script src="/Script.js" defer></script>
-</body></html>
+<section class="page" id="page-chat"><div class="chat-area"><div class="welcome" id="welcome"><div class="orb"><span>F</span></div><div class="eyebrow">FACEX AI ASSISTANT</div><h1>What can I help you<br><em>create today?</em></h1><p>Ask a question, explore an idea, or build something new.</p><div class="suggestions"><button data-prompt="Explain a complex topic in simple terms."><span>✧</span><b>Learn something</b><small>Break down any topic</small></button><button data-prompt="Help me build a project from scratch."><span>⌘</span><b>Build a project</b><small>Plan, code and create</small></button><button data-prompt="Write a clear and engaging article about technology."><span>✎</span><b>Write something</b><small>Ideas into words</small></button><button data-prompt="Give me five creative business ideas."><span>◈</span><b>Explore ideas</b><small>Think beyond limits</small></button></div></div><div class="messages" id="messages" aria-live="polite"></div></div><footer class="composer-wrap"><div class="composer"><textarea id="prompt" rows="1" placeholder="Message FACEX AI..." aria-label="Message FACEX AI"></textarea><div class="composer-tools"><div class="tool-left"><select id="provider" aria-label="AI provider"><option value="groq">Groq · GPT-OSS 120B</option><option value="gemini">Gemini</option><option value="openrouter">OpenRouter</option></select><span class="secure">⌁ Provider key stays server-side</span></div><button id="sendButton" class="send" aria-label="Send message">↑</button></div></div><p class="disclaimer">FACEX AI can make mistakes. Verify important information.</p></footer></section>
+<section class="page" id="page-models"><div class="page-heading"><div><div class="eyebrow">MODEL DIRECTORY</div><h1>Model <em>Hub</em></h1><p>Available FACEX routing profiles and provider connections.</p></div></div><div class="model-list" id="modelList"><div class="loading">Loading model routes…</div></div><div class="notice"><b>Model ownership</b><p>These are product routing profiles, not claims of independently trained FACEX model weights.</p></div></section>
+<section class="page" id="page-api"><div class="page-heading"><div><div class="eyebrow">BUILD WITH FACEX</div><h1>Developer <em>API</em></h1><p>Connect applications to the FACEX AI chat endpoint.</p></div></div><div class="api-panel"><span class="api-label">CHAT COMPLETIONS ENDPOINT</span><code>POST https://facexai.com/api/chat</code><p>Send a JSON body containing a messages array. The server selects the configured provider and keeps API credentials private.</p><pre><code>fetch("https://facexai.com/api/chat", {
+  method: "POST",
+  headers: { "Content-Type": "application/json" },
+  body: JSON.stringify({
+    messages: [{ role: "user", content: "Hello FACEX" }]
+  })
+});</code></pre><div class="api-endpoints"><div><b>GET</b><code>/api/health</code><small>Service health</small></div><div><b>GET</b><code>/api/models</code><small>Models and provider status</small></div></div></div></section>
+<section class="page" id="page-settings"><div class="page-heading"><div><div class="eyebrow">CONFIGURATION</div><h1>Workspace <em>Settings</em></h1><p>Review server-side provider configuration.</p></div></div><div class="settings-panel"><h2>AI provider connections</h2><p>API keys are configured in Render environment variables. Secret values are never sent to this page.</p><div id="providerStatus" class="provider-status">Loading provider status…</div></div><div class="settings-panel"><h2>Domain</h2><p><a href="https://facexai.com">https://facexai.com</a></p><p class="muted">Custom-domain DNS and SSL must also be configured with your hosting and DNS providers.</p></div><div class="settings-panel"><h2>Session</h2><p>Conversation history currently exists only in this browser session. Account login and cloud conversation storage are not enabled yet.</p></div></section>
+</main></div><div class="toast" id="toast" role="status"></div><script src="/Script.js" defer></script></body></html>
