@@ -1,0 +1,2 @@
+# Project operations
+Shared configuration, scripts, documentation, GitHub workflows, environment templates and deployment definitions. Root-level package.json, .env.example, README.md and render.yaml are authoritative.
